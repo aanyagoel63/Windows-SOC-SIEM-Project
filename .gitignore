@@ -1,0 +1,10 @@
+desktop.ini
+Thumbs.db
+.env
+.env.*
+*.key
+*.pem
+*.p12
+*.evtx
+security_logs.jsonl
+~$*
